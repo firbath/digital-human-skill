@@ -92,8 +92,6 @@ duix-cli compose status ls
 # Download result
 duix-cli compose download <task_id>
 
-# Delete task
-duix-cli compose delete <task_id>
 ```
 
 ## Parameters
